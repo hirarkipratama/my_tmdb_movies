@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application>
+        <activity
+            android:name="me.hirarkipratama.starter.movies.presentation.genres.GenreActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="me.hirarkipratama.starter.movies.presentation.discovery.DiscoverMoviesActivity"
+            android:exported="false" />
+        <activity
+            android:name="me.hirarkipratama.starter.movies.presentation.detail.MovieDetailActivity"
+            android:exported="false" />
+        <activity
+            android:name="me.hirarkipratama.starter.movies.presentation.reviews.MovieReviewsActivity"
+            android:exported="false" />
+    </application>
+</manifest>

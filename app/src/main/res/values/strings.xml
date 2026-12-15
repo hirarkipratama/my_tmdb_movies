@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">TMDB Movies</string>
+    <string name="logout_message">Good Bye :)</string>
+    <string name="homepage">Homepage</string>
+</resources>
